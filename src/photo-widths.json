@@ -1,0 +1,193 @@
+{
+  "photos/jerk-chicken.png": [
+    320,
+    520,
+    760,
+    1080,
+    1500
+  ],
+  "photos/jerk-pork.png": [
+    240,
+    420,
+    680,
+    1000,
+    1500
+  ],
+  "photos/jerk-shrimp.png": [
+    240,
+    420,
+    680,
+    1000,
+    1500
+  ],
+  "photos/coco-sandwich.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/oxtail.png": [
+    240,
+    420,
+    680,
+    1000,
+    1500
+  ],
+  "photos/goat.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/stew-chicken.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/callaloo.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/pumpkin.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/snapper.png": [
+    240,
+    420,
+    680,
+    1000,
+    1500
+  ],
+  "photos/pelau.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/flying-fish.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/roti.png": [
+    240,
+    420,
+    680,
+    1000,
+    1500
+  ],
+  "photos/doubles.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/patty-beef.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/patty-veg.png": [
+    240,
+    420,
+    680,
+    1000,
+    1200
+  ],
+  "photos/side-rice.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/side-festival.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/side-plantain.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/side-macaroni.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/side-cabbage.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/side-coco.png": [
+    160,
+    300,
+    460,
+    600
+  ],
+  "photos/sweet-toto.png": [
+    160,
+    300,
+    460,
+    840
+  ],
+  "photos/sweet-pudding.png": [
+    160,
+    300,
+    460,
+    840
+  ],
+  "photos/drink-sorrel.png": [
+    120,
+    200,
+    320,
+    460
+  ],
+  "photos/drink-ginger.png": [
+    120,
+    200,
+    320,
+    460
+  ],
+  "photos/drink-soursop.png": [
+    120,
+    200,
+    320,
+    460
+  ],
+  "photos/drum.jpg": [
+    640,
+    1000,
+    1440,
+    2048
+  ],
+  "photos/house.jpg": [
+    640,
+    1000,
+    1440,
+    2000
+  ],
+  "photos/share.jpg": []
+}

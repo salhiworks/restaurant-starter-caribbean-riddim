@@ -1,0 +1,2016 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 20,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 12,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 9,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 17,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 3,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "471aa4f3-fc98-4b8f-876d-d70f7942a43b",
+        "name": "Jerk",
+        "items": [
+          {
+            "id": "2c4d9d69-242f-4605-9648-ef32f4416bc2",
+            "name": "Jerk chicken",
+            "image": "photos/jerk-chicken.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "67805039-6c95-4aea-b1d7-9d277feb19a2",
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "9cd9c7fb-63e1-4e7f-a240-49e4c84b373c",
+                "name": "Quarter",
+                "price": 1200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9c206de3-cef1-4a93-9161-380adf696d47",
+                "name": "Half",
+                "price": 1800,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8910add9-17c7-4f02-8d09-cca539320c6b",
+                "name": "Whole",
+                "price": 3300,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.450Z",
+            "categoryId": "471aa4f3-fc98-4b8f-876d-d70f7942a43b",
+            "description": "Jamaica. A night in allspice, thyme and Scotch bonnet, then slow over the wood until the skin blisters.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "39bff046-8761-4ef7-82cd-13a1175926f8",
+            "name": "Jerk pork",
+            "image": "photos/jerk-pork.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "67805039-6c95-4aea-b1d7-9d277feb19a2",
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "786da726-90f2-4f20-a244-9e87216e7d10",
+                "name": "Half pound",
+                "price": 1600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e31f7b3d-9791-4890-af18-ed1776b21496",
+                "name": "Pound",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.504Z",
+            "categoryId": "471aa4f3-fc98-4b8f-876d-d70f7942a43b",
+            "description": "Jamaica. Shoulder with the bone in, chopped when you order.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "890f33d9-3639-40de-92f5-1df556440834",
+            "name": "Jerk shrimp",
+            "image": "photos/jerk-shrimp.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "67805039-6c95-4aea-b1d7-9d277feb19a2",
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "fb287949-6ea0-440e-96df-3298f7f09aae",
+                "name": "Six",
+                "price": 1700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ef0bbc07-9262-49e0-baaf-a8f15a049775",
+                "name": "Twelve",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.525Z",
+            "categoryId": "471aa4f3-fc98-4b8f-876d-d70f7942a43b",
+            "description": "Large shrimp on a skewer, tails on, charred at the edges. Lime.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "af2ec852-7b37-4f05-b891-dbabd71d6e6d",
+            "name": "Jerk chicken on coco bread",
+            "image": "photos/coco-sandwich.png",
+            "price": 1450,
+            "visible": true,
+            "groupIds": [
+              "67805039-6c95-4aea-b1d7-9d277feb19a2"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.541Z",
+            "categoryId": "471aa4f3-fc98-4b8f-876d-d70f7942a43b",
+            "description": "Chopped thigh, slaw and jerk sauce in soft folded bread.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.277Z",
+        "description": "Off the drum, over allspice wood. Every plate comes with two sides."
+      },
+      {
+        "id": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+        "name": "Stews & curries",
+        "items": [
+          {
+            "id": "7c8978ac-0674-4857-9262-4a8124142738",
+            "name": "Oxtail and butter beans",
+            "image": "photos/oxtail.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "5b9f4d1d-1ec0-4c35-ba1a-51ef03c041d3",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "a2b7b614-527e-4124-9849-d17ceae24cce",
+                "name": "Regular",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "d9b7d270-ca32-4bb6-9264-314049c0aace",
+                "name": "Large",
+                "price": 3200,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.553Z",
+            "categoryId": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+            "description": "Jamaica. Browned hard, then four hours in its own gravy.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "052b2480-5539-4f59-a418-fc91f79db0c0",
+            "name": "Curry goat",
+            "image": "photos/goat.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "5b9f4d1d-1ec0-4c35-ba1a-51ef03c041d3",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "14d97701-8103-44d6-b5fa-f2da8fcb3157",
+                "name": "Regular",
+                "price": 1900,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "3c6bebe9-2e5d-4eab-b2a5-cee0bddfe6a5",
+                "name": "Large",
+                "price": 2600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.565Z",
+            "categoryId": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+            "description": "Jamaica. Potato, thyme, allspice. Mind the bones.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "516726b2-1aac-4b51-8f56-9e465d568b56",
+            "name": "Brown stew chicken",
+            "image": "photos/stew-chicken.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "5b9f4d1d-1ec0-4c35-ba1a-51ef03c041d3",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "48a251b6-e8d0-4a20-9664-b3173924007c",
+                "name": "Regular",
+                "price": 1500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "a74cf235-21a3-4502-a74d-8f113ac4ce9e",
+                "name": "Large",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "soybeans",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.577Z",
+            "categoryId": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+            "description": "Jamaica. Seared dark, then stewed with sweet peppers and onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ec8b512f-034f-4ad0-932f-a889dd7772cb",
+            "name": "Callaloo and saltfish",
+            "image": "photos/callaloo.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [
+              {
+                "id": "e8046d9f-3726-46cc-b075-4a45686d4593",
+                "name": "Regular",
+                "price": 1600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "994eaeb4-6a20-42bf-a941-41cb1da7f359",
+                "name": "Large",
+                "price": 2200,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.586Z",
+            "categoryId": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+            "description": "Jamaica. Greens and salt cod with tomato and onion.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d44833e9-f0c8-4f69-a51d-ac0c1b595b35",
+            "name": "Pumpkin and chickpea stew",
+            "image": "photos/pumpkin.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "83761ab2-e027-4f25-884e-975b336f688a",
+              "a828185b-c95f-48bd-8a89-4f886e7c6dbf"
+            ],
+            "variants": [
+              {
+                "id": "37f07748-4451-43f4-b355-5555f32c0adc",
+                "name": "Regular",
+                "price": 1400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b907f361-420d-4375-9f40-e9bca92a728c",
+                "name": "Large",
+                "price": 1900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.597Z",
+            "categoryId": "bd6d4eb3-7256-4852-87ca-582b2c69ad71",
+            "description": "Coconut milk, okra and small wheat dumplings. No meat, no dairy.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.298Z",
+        "description": "On since morning, bones in. Every plate comes with two sides."
+      },
+      {
+        "id": "8f3dc133-8c16-48d1-aae4-5312e0f3436c",
+        "name": "Roti & patties",
+        "items": [
+          {
+            "id": "3b2ffed7-86ca-4ece-a2f3-cb94f9fde2f4",
+            "name": "Roti",
+            "image": "photos/roti.png",
+            "price": 1500,
+            "visible": true,
+            "groupIds": [
+              "9ebe1e16-390e-45b4-b4ea-08673bd7b619",
+              "a828185b-c95f-48bd-8a89-4f886e7c6dbf"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.607Z",
+            "categoryId": "8f3dc133-8c16-48d1-aae4-5312e0f3436c",
+            "description": "Trinidad and Tobago. Dhalpuri, with ground split peas inside the dough, folded around the filling you choose.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0182d81e-cec7-4edc-9348-8e51aa795045",
+            "name": "Doubles",
+            "image": "photos/doubles.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a828185b-c95f-48bd-8a89-4f886e7c6dbf"
+            ],
+            "variants": [
+              {
+                "id": "925958f1-b47c-4e7c-a537-f9f0b31e01c7",
+                "name": "One",
+                "price": 400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "43e97145-3fad-419c-aa21-d5c41a4590ba",
+                "name": "Two",
+                "price": 750,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.614Z",
+            "categoryId": "8f3dc133-8c16-48d1-aae4-5312e0f3436c",
+            "description": "Trinidad and Tobago. Curried chickpeas on soft fried bread, cucumber, tamarind.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7e488cc7-e2e3-4a7a-917c-cea87d88549e",
+            "name": "Beef patty",
+            "image": "photos/patty-beef.png",
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "2f2d6562-2e2e-479d-afa3-e98c35821e3d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.634Z",
+            "categoryId": "8f3dc133-8c16-48d1-aae4-5312e0f3436c",
+            "description": "Jamaica. Turmeric pastry that goes everywhere.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "94bd495a-23d4-418a-8b5a-83d0b5c417a9",
+            "name": "Vegetable patty",
+            "image": "photos/patty-veg.png",
+            "price": 450,
+            "visible": true,
+            "groupIds": [
+              "2f2d6562-2e2e-479d-afa3-e98c35821e3d"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.651Z",
+            "categoryId": "8f3dc133-8c16-48d1-aae4-5312e0f3436c",
+            "description": "Cabbage, callaloo, carrot, corn and thyme.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.333Z",
+        "description": "Made to be eaten out of paper."
+      },
+      {
+        "id": "66f24c41-f980-46fe-9236-4a447fe7fecf",
+        "name": "Specials",
+        "items": [
+          {
+            "id": "99840a51-e8ca-4b7f-a2c5-fe6f4ffb01d3",
+            "name": "Escovitch snapper",
+            "image": "photos/snapper.png",
+            "price": 2900,
+            "visible": true,
+            "groupIds": [
+              "b88a8ef1-7959-4221-b848-c20cc06e297a",
+              "7af501f0-d100-4e69-934d-6d686a42ae5c"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "soybeans",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.661Z",
+            "categoryId": "66f24c41-f980-46fe-9236-4a447fe7fecf",
+            "description": "Jamaica. A whole fish fried crisp under pickled onion, carrot and Scotch bonnet.",
+            "dietaryTags": [
+              "spicy"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "edeb2332-7513-42fe-83b5-48b6340444e3",
+            "name": "Chicken pelau",
+            "image": "photos/pelau.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a828185b-c95f-48bd-8a89-4f886e7c6dbf"
+            ],
+            "variants": [
+              {
+                "id": "6f4ac4c9-7337-4ae7-b1d6-5102bbe9d253",
+                "name": "Regular",
+                "price": 1700,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "3bdc2755-de3b-41da-952b-fe25fe65c831",
+                "name": "Large",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.672Z",
+            "categoryId": "66f24c41-f980-46fe-9236-4a447fe7fecf",
+            "description": "Trinidad and Tobago. Rice, pigeon peas and chicken cooked down in burnt sugar and coconut milk.",
+            "dietaryTags": [
+              "dairy_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b0101531-462a-4455-8b0d-c5dbbc3ca96b",
+            "name": "Flying fish and cou-cou",
+            "image": "photos/flying-fish.png",
+            "price": 2300,
+            "visible": true,
+            "groupIds": [
+              "a828185b-c95f-48bd-8a89-4f886e7c6dbf"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T12:32:59.931Z",
+            "categoryId": "66f24c41-f980-46fe-9236-4a447fe7fecf",
+            "description": "Barbados. Steamed flying fish in tomato gravy over cornmeal and okra.",
+            "dietaryTags": [],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.393Z",
+        "description": "One pot of each a day. When it is gone, it is gone."
+      },
+      {
+        "id": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "7c116996-90af-489c-a5a0-4e8a894563dd",
+            "name": "Rice and peas",
+            "image": "photos/side-rice.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "1ec88bfd-91a7-4331-9af8-b3182482c67b",
+                "name": "Small",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "4ab5d8a1-173f-430b-8a1c-653d3e57c5e7",
+                "name": "Large",
+                "price": 800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.701Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Kidney beans, coconut milk, thyme.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "9dfe0871-575d-48f3-8c99-33f76aceec36",
+            "name": "Festival",
+            "image": "photos/side-festival.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "f795849d-1211-4b57-a473-80fa33273a20",
+                "name": "Three",
+                "price": 400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ff214737-d7ba-462b-b77f-61845307dfa5",
+                "name": "Six",
+                "price": 700,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.717Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Sweet fried cornmeal dumplings.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8453461c-43f9-4083-b994-210f6b15bdc6",
+            "name": "Fried plantain",
+            "image": "photos/side-plantain.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "63df8b4a-75c0-4b16-a291-5f75138e0265",
+                "name": "Small",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "59cd389c-381e-49ce-99b5-3a22a7ed22ff",
+                "name": "Large",
+                "price": 800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.725Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Ripe, so the edges go dark.",
+            "dietaryTags": [
+              "vegan"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e251f840-0b51-4846-bc92-08d3979c086f",
+            "name": "Macaroni pie",
+            "image": "photos/side-macaroni.png",
+            "price": 600,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.736Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Barbados and Trinidad both claim it. Cheddar, mustard, a hard top.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "f48ff8ed-4f6d-4cf5-b606-613ad0088110",
+            "name": "Steamed cabbage",
+            "image": "photos/side-cabbage.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "ba1ee3b3-8eb3-4496-870f-4cb761d2c89c",
+                "name": "Small",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "648a8b72-37f7-43cd-a546-c194222ba8a8",
+                "name": "Large",
+                "price": 800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.758Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Carrot, sweet pepper, thyme.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "5da164cc-d3a0-45f8-8e1b-03e3d4989510",
+            "name": "Coco bread",
+            "image": "photos/side-coco.png",
+            "price": 300,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.779Z",
+            "categoryId": "d6fbfc3f-2305-4564-8465-9c4dcc8f2225",
+            "description": "Soft, folded, buttered.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.411Z",
+        "description": "Any two come with a plate. Here they are on their own."
+      },
+      {
+        "id": "44b1323d-897b-447c-9489-e5f3216525c8",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "34d4c08d-1926-4cf4-9837-663ac92898d3",
+            "name": "Sorrel",
+            "image": "photos/drink-sorrel.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a026cbd1-aa4a-4b52-9978-c73c91f78986"
+            ],
+            "variants": [
+              {
+                "id": "11a61582-c901-4088-a614-c60f422ee1cc",
+                "name": "16 oz",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b328ae4e-889d-4dc2-80fd-4bfb9ce444fd",
+                "name": "32 oz",
+                "price": 900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.792Z",
+            "categoryId": "44b1323d-897b-447c-9489-e5f3216525c8",
+            "description": "Hibiscus steeped overnight with ginger and orange peel.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e23033af-573f-41bd-9e3e-e7469ddad996",
+            "name": "Ginger beer",
+            "image": "photos/drink-ginger.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a026cbd1-aa4a-4b52-9978-c73c91f78986"
+            ],
+            "variants": [
+              {
+                "id": "2a4acd1b-4cc6-4259-8a33-0a6b74813b5c",
+                "name": "16 oz",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ebaa2e4f-7e65-4a02-b965-51508b005338",
+                "name": "32 oz",
+                "price": 900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.801Z",
+            "categoryId": "44b1323d-897b-447c-9489-e5f3216525c8",
+            "description": "Fresh root, lime, and a real bite.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "b9d3e772-8413-4d5c-abcd-098ea7a67c7d",
+            "name": "Soursop juice",
+            "image": "photos/drink-soursop.png",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "a026cbd1-aa4a-4b52-9978-c73c91f78986"
+            ],
+            "variants": [
+              {
+                "id": "fb6f68b9-0f05-4189-a718-67cec36c2ba5",
+                "name": "16 oz",
+                "price": 600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "532106d7-e1dd-4fed-b15d-3e5b73a48583",
+                "name": "32 oz",
+                "price": 1100,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.810Z",
+            "categoryId": "44b1323d-897b-447c-9489-e5f3216525c8",
+            "description": "The fruit, condensed milk, nutmeg.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.421Z",
+        "description": "Made here. No alcohol in any of them."
+      },
+      {
+        "id": "2e7eb7d1-d8c3-4d5b-91fc-932d4628892f",
+        "name": "Sweet",
+        "items": [
+          {
+            "id": "6f1021e0-4ddd-4547-bead-d5384e3b4df4",
+            "name": "Coconut toto",
+            "image": "photos/sweet-toto.png",
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.819Z",
+            "categoryId": "2e7eb7d1-d8c3-4d5b-91fc-932d4628892f",
+            "description": "Jamaica. Coconut cake you can hold in one hand.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "95c251f2-eeb0-4bfd-b813-9f4b80904f19",
+            "name": "Sweet potato pudding",
+            "image": "photos/sweet-pudding.png",
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T12:32:59.834Z",
+            "categoryId": "2e7eb7d1-d8c3-4d5b-91fc-932d4628892f",
+            "description": "Jamaica. Dense and dark, soft on top.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T12:32:59.435Z",
+        "description": "Baked in the morning."
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 8,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 5,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 2,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 7,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "7af501f0-d100-4e69-934d-6d686a42ae5c",
+        "max": 3,
+        "min": 0,
+        "name": "Extras",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "fcdc5c8c-d600-476a-8669-3a2246a78450",
+            "name": "Extra jerk sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "18fdf719-ca81-4282-a670-a1cbce9f1136",
+            "name": "Escovitch pickle",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9b924920-2025-445d-8f11-994b00e4c954",
+            "name": "Avocado",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d17e1e23-f25d-4675-9423-105c198168c3",
+            "name": "Coco bread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.238Z",
+        "description": ""
+      },
+      {
+        "id": "9ebe1e16-390e-45b4-b4ea-08673bd7b619",
+        "max": 1,
+        "min": 1,
+        "name": "Filling",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "a04aaa74-edbc-449e-85bc-1a61aef9e578",
+            "name": "Curry chicken",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7f29cec5-5d91-4163-bb81-49e6dbbdd510",
+            "name": "Curry goat",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7a63dc2b-9ceb-4d7f-b5a5-32f065907125",
+            "name": "Curry shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 400,
+            "availableAgainAt": null
+          },
+          {
+            "id": "56e24260-5ff3-45e5-8971-3301556a1bfe",
+            "name": "Potato and chickpea",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.249Z",
+        "description": ""
+      },
+      {
+        "id": "5b9f4d1d-1ec0-4c35-ba1a-51ef03c041d3",
+        "max": 1,
+        "min": 1,
+        "name": "Gravy",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "e4ce0b8d-3476-4998-957b-f8df1570dc06",
+            "name": "On the rice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5cca7912-c059-4859-a4c0-4ae2c868a76f",
+            "name": "On the side",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e869b8bb-bd57-4b02-9dd2-15d979e1b2f6",
+            "name": "Extra gravy",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ed19a178-a39c-487a-a64a-5d6c1d126c57",
+            "name": "Easy on the gravy",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.229Z",
+        "description": ""
+      },
+      {
+        "id": "67805039-6c95-4aea-b1d7-9d277feb19a2",
+        "max": 1,
+        "min": 1,
+        "name": "Heat",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "dca88064-2b4f-4fbe-8f7c-43e16cb64e19",
+            "name": "No sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a0226cfd-db8a-49ed-b1b0-34e8b3e10ee5",
+            "name": "Mild",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "beec2eb1-fb0d-4e56-bba3-cfa385dfa316",
+            "name": "Medium",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "51c76914-3b83-4e18-ae00-b3dd7c80d8a6",
+            "name": "Hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "c1316540-4de3-4aad-a556-235e78d6b7b9",
+            "name": "Extra hot",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.159Z",
+        "description": "How much Scotch bonnet goes into the jerk sauce."
+      },
+      {
+        "id": "2f2d6562-2e2e-479d-afa3-e98c35821e3d",
+        "max": 1,
+        "min": 1,
+        "name": "How you want it",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "99b9e972-9d3d-454a-a3a9-33aea2d7220d",
+            "name": "In paper",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3579f3a0-810f-4529-9d9d-e6a5e7d906c4",
+            "name": "In coco bread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 250,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.260Z",
+        "description": ""
+      },
+      {
+        "id": "a026cbd1-aa4a-4b52-9978-c73c91f78986",
+        "max": 1,
+        "min": 1,
+        "name": "Ice",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "ae679a66-206c-44ed-a073-1a9d6fb6f711",
+            "name": "Ice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4e48e1d2-de21-4293-8fca-39309998a2f7",
+            "name": "Light ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ee93e911-0d34-46e8-8c3d-1483a509cd49",
+            "name": "No ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.268Z",
+        "description": ""
+      },
+      {
+        "id": "a828185b-c95f-48bd-8a89-4f886e7c6dbf",
+        "max": 1,
+        "min": 1,
+        "name": "Pepper sauce",
+        "usedBy": 5,
+        "options": [
+          {
+            "id": "cdb6161b-cb70-463e-98f8-8bfef5108ef8",
+            "name": "No pepper",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "0252f0f1-b741-4a84-ba52-1cddde1668b1",
+            "name": "A little pepper",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3c1136b3-0b11-4a63-ac75-f2f396b03a8b",
+            "name": "Some pepper",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "11e084c8-b5b2-46cb-b639-88bea9bc1995",
+            "name": "Plenty of pepper",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.196Z",
+        "description": "Scotch bonnet, mustard, vinegar."
+      },
+      {
+        "id": "b88a8ef1-7959-4221-b848-c20cc06e297a",
+        "max": 2,
+        "min": 2,
+        "name": "Two sides",
+        "usedBy": 8,
+        "options": [
+          {
+            "id": "f976d2b7-11f6-4ada-a3f9-e4c461e5d48e",
+            "name": "Rice and peas",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f345b193-a322-4901-957e-0c8af3144edc",
+            "name": "Steamed cabbage",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "99573137-c139-4d45-b785-14ad88c33020",
+            "name": "Festival",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "95bd2946-a397-4c08-b33a-88969466446c",
+            "name": "Fried plantain",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5083b450-f65f-4291-a0fb-0eaa22684ba2",
+            "name": "Macaroni pie",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.208Z",
+        "description": ""
+      },
+      {
+        "id": "83761ab2-e027-4f25-884e-975b336f688a",
+        "max": 2,
+        "min": 2,
+        "name": "Two vegan sides",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "4ad113f9-3c6c-429b-bc89-8d4abd6a8e60",
+            "name": "Rice and peas",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "a07f21b6-a876-4ab5-9d75-f86cca88dcfc",
+            "name": "Steamed cabbage",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "23722775-7c4f-43ec-a88a-d533345b03da",
+            "name": "Festival",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f9b766d9-f709-4be0-a866-188698d5317a",
+            "name": "Fried plantain",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.220Z",
+        "description": ""
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Sunday Riddim",
+    "phone": "+13055550148",
+    "email": "hello@sunday-riddim.example",
+    "addressLine1": "6140 Calabash Row",
+    "addressLine2": null,
+    "locality": "Miami",
+    "region": "FL",
+    "postcode": "33138",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 70000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 20,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 45,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 3,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "21:00",
+          "weekday": 2
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:00",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:00",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "23:00",
+          "weekday": 5
+        },
+        {
+          "opens": "11:30",
+          "closes": "23:00",
+          "weekday": 6
+        },
+        {
+          "opens": "11:00",
+          "closes": "21:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "962dcf2d-349c-401f-86f0-ceb2408c4768",
+        "fee": 299,
+        "name": "Little River & Little Haiti",
+        "active": true,
+        "minimum": 1800,
+        "freeOver": 6000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T12:32:59.083Z"
+      },
+      {
+        "id": "ce65bb92-be01-449b-a7b5-317549cc2bbb",
+        "fee": 449,
+        "name": "Wynwood & Edgewater",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "33127"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.097Z"
+      },
+      {
+        "id": "1a6b9ee2-6d2a-4516-ad34-360cc026169c",
+        "fee": 549,
+        "name": "North Miami",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "33161"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.107Z"
+      },
+      {
+        "id": "63675cfe-2f52-4d63-b6b1-ff4770cbf6b1",
+        "fee": 799,
+        "name": "Miami Beach",
+        "active": false,
+        "minimum": 4500,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "33139"
+          }
+        ],
+        "updatedAt": "2026-12-22T12:32:59.115Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

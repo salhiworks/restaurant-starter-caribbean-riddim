@@ -1,0 +1,31 @@
+{
+  "items": {
+    "Jerk chicken": "photos/jerk-chicken.png",
+    "Jerk pork": "photos/jerk-pork.png",
+    "Jerk shrimp": "photos/jerk-shrimp.png",
+    "Jerk chicken on coco bread": "photos/coco-sandwich.png",
+    "Oxtail and butter beans": "photos/oxtail.png",
+    "Curry goat": "photos/goat.png",
+    "Brown stew chicken": "photos/stew-chicken.png",
+    "Callaloo and saltfish": "photos/callaloo.png",
+    "Pumpkin and chickpea stew": "photos/pumpkin.png",
+    "Roti": "photos/roti.png",
+    "Doubles": "photos/doubles.png",
+    "Beef patty": "photos/patty-beef.png",
+    "Vegetable patty": "photos/patty-veg.png",
+    "Escovitch snapper": "photos/snapper.png",
+    "Chicken pelau": "photos/pelau.png",
+    "Flying fish and cou-cou": "photos/flying-fish.png",
+    "Rice and peas": "photos/side-rice.png",
+    "Festival": "photos/side-festival.png",
+    "Fried plantain": "photos/side-plantain.png",
+    "Macaroni pie": "photos/side-macaroni.png",
+    "Steamed cabbage": "photos/side-cabbage.png",
+    "Coco bread": "photos/side-coco.png",
+    "Sorrel": "photos/drink-sorrel.png",
+    "Ginger beer": "photos/drink-ginger.png",
+    "Soursop juice": "photos/drink-soursop.png",
+    "Coconut toto": "photos/sweet-toto.png",
+    "Sweet potato pudding": "photos/sweet-pudding.png"
+  }
+}

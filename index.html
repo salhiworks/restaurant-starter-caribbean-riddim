@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- These words match the content defaults (src/content/schema.ts) and the restaurant's settings.
+         A real restaurant changes them here once, before its first deploy (CUSTOMIZE.md). -->
+    <title>Sunday Riddim — Caribbean kitchen in Little River, Miami</title>
+    <meta name="description" content="Jerk chicken and pork from the drum, oxtail, curry goat, roti and patties in Little River, Miami. Order for pickup or delivery.">
+    <meta name="theme-color" content="#14110f">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sunday Riddim">
+    <meta property="og:title" content="Sunday Riddim — jerk chicken from the drum">
+    <meta property="og:description" content="A Caribbean kitchen in Little River, Miami. Pickup and delivery.">
+    <meta property="og:image" content="/photos/share.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="A printed poster in yellow, pink and blue with the words Jerk chicken, and half a charred jerk chicken in front of it">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <!-- The headliner's picture is fetched before the page's code asks for it. -->
+    <link rel="preload" as="image" type="image/avif" href="/photos/jerk-chicken.760w.avif" imagesrcset="/photos/jerk-chicken.320w.avif 320w, /photos/jerk-chicken.520w.avif 520w, /photos/jerk-chicken.760w.avif 760w, /photos/jerk-chicken.1080w.avif 1080w, /photos/jerk-chicken.1500w.avif 1500w" imagesizes="(max-width: 700px) 84vw, (max-width: 1100px) 56vw, 42vw" fetchpriority="high">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Sunday Riddim",
+        "servesCuisine": ["Caribbean"],
+        "telephone": "+1-305-555-0148",
+        "email": "hello@sunday-riddim.example",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "6140 Calabash Row",
+          "addressLocality": "Miami",
+          "addressRegion": "FL",
+          "postalCode": "33138",
+          "addressCountry": "US"
+        },
+        "acceptsReservations": false,
+        "hasMenu": "/#menu"
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,465 @@
+{
+  "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/caribbean-riddim (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+  "photos": [
+    {
+      "name": "jerk-chicken",
+      "master": "generated/jerk-b-cut",
+      "ratio": "1772:2370",
+      "width": 1500,
+      "widths": [
+        320,
+        520,
+        760,
+        1080,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Half a jerk chicken, skin charred almost black in places, smoke-pink inside, shining with fat"
+    },
+    {
+      "name": "jerk-pork",
+      "master": "generated/jerk-pork-cut",
+      "ratio": "1638:1227",
+      "width": 1500,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pile of chopped jerk pork on brown paper with a split Scotch bonnet pepper"
+    },
+    {
+      "name": "jerk-shrimp",
+      "master": "generated/jerk-shrimp-cut",
+      "ratio": "2354:1771",
+      "width": 1500,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Two skewers of charred jerk shrimp with half a grilled lime"
+    },
+    {
+      "name": "coco-sandwich",
+      "master": "generated/coco-sandwich-cut",
+      "ratio": "2392:1788",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Jerk chicken and slaw spilling out of folded coco bread"
+    },
+    {
+      "name": "oxtail",
+      "master": "generated/oxtail-cut",
+      "ratio": "2049:2024",
+      "width": 1500,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A dented pot heaped with dark braised oxtail and butter beans, gravy running down the side"
+    },
+    {
+      "name": "goat",
+      "master": "generated/goat-cut",
+      "ratio": "2369:1774",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Curry goat with potato and thyme in a dented aluminum dish"
+    },
+    {
+      "name": "stew-chicken",
+      "master": "generated/stew-chicken-cut",
+      "ratio": "2374:1800",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Brown stew chicken with sweet peppers and onion in a foil tray"
+    },
+    {
+      "name": "callaloo",
+      "master": "generated/callaloo-cut",
+      "ratio": "1638:1220",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Callaloo and flaked saltfish with tomato and yellow pepper on a metal plate"
+    },
+    {
+      "name": "pumpkin",
+      "master": "generated/pumpkin-cut",
+      "ratio": "2314:1760",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A pan of pumpkin and chickpea stew with okra and small dumplings"
+    },
+    {
+      "name": "snapper",
+      "master": "generated/snapper-cut",
+      "ratio": "2735:1266",
+      "width": 1500,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A whole fried red snapper under pickled onion, carrot and pepper rings"
+    },
+    {
+      "name": "pelau",
+      "master": "generated/pelau-cut",
+      "ratio": "2357:1774",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A wide pan of chicken pelau with pigeon peas and one orange pepper"
+    },
+    {
+      "name": "flying-fish",
+      "master": "generated/flying-fish-cut",
+      "ratio": "1638:1232",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Rolled flying fish in tomato gravy beside a dome of cornmeal cou-cou with okra"
+    },
+    {
+      "name": "roti",
+      "master": "generated/roti-cut",
+      "ratio": "2383:1723",
+      "width": 1500,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1500
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A roti cut in half, curry chicken and potato spilling out of the soft bread"
+    },
+    {
+      "name": "doubles",
+      "master": "generated/doubles-cut",
+      "ratio": "1638:1383",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Doubles: two soft fried breads under curried chickpeas, cucumber and pepper sauce"
+    },
+    {
+      "name": "patty-beef",
+      "master": "generated/patty-beef-cut",
+      "ratio": "2364:1773",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A golden beef patty with one broken open in front of it"
+    },
+    {
+      "name": "patty-veg",
+      "master": "generated/patty-veg-cut",
+      "ratio": "2362:1766",
+      "width": 1200,
+      "widths": [
+        240,
+        420,
+        680,
+        1000,
+        1200
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A vegetable patty broken open to show cabbage, carrot and greens"
+    },
+    {
+      "name": "side-rice",
+      "master": "generated/side-rice",
+      "ratio": "655:556",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A small metal bowl of rice and peas"
+    },
+    {
+      "name": "side-festival",
+      "master": "generated/side-festival",
+      "ratio": "649:583",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Four golden festival dumplings"
+    },
+    {
+      "name": "side-plantain",
+      "master": "generated/side-plantain",
+      "ratio": "679:558",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Slices of fried ripe plantain, dark at the edges"
+    },
+    {
+      "name": "side-macaroni",
+      "master": "generated/side-macaroni",
+      "ratio": "628:604",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A thick square of macaroni pie with a browned top"
+    },
+    {
+      "name": "side-cabbage",
+      "master": "generated/side-cabbage",
+      "ratio": "649:547",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A small metal bowl of steamed cabbage and carrot"
+    },
+    {
+      "name": "side-coco",
+      "master": "generated/side-coco",
+      "ratio": "704:534",
+      "width": 600,
+      "widths": [
+        160,
+        300,
+        460,
+        600
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "Two folded coco breads"
+    },
+    {
+      "name": "sweet-toto",
+      "master": "generated/sweet-toto",
+      "ratio": "900:730",
+      "width": 840,
+      "widths": [
+        160,
+        300,
+        460,
+        840
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A square of coconut toto, coarse with coconut"
+    },
+    {
+      "name": "sweet-pudding",
+      "master": "generated/sweet-pudding",
+      "ratio": "882:724",
+      "width": 840,
+      "widths": [
+        160,
+        300,
+        460,
+        840
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A slice of dark sweet potato pudding with raisins"
+    },
+    {
+      "name": "drink-sorrel",
+      "master": "generated/drink-sorrel",
+      "ratio": "492:1060",
+      "width": 460,
+      "widths": [
+        120,
+        200,
+        320,
+        460
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A tall glass of deep red sorrel over ice"
+    },
+    {
+      "name": "drink-ginger",
+      "master": "generated/drink-ginger",
+      "ratio": "489:1062",
+      "width": 460,
+      "widths": [
+        120,
+        200,
+        320,
+        460
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A tall glass of cloudy ginger beer with lime"
+    },
+    {
+      "name": "drink-soursop",
+      "master": "generated/drink-soursop",
+      "ratio": "497:1062",
+      "width": 460,
+      "widths": [
+        120,
+        200,
+        320,
+        460
+      ],
+      "avif": true,
+      "alpha": true,
+      "alt": "A tall glass of white soursop juice with nutmeg"
+    },
+    {
+      "name": "drum",
+      "master": "generated/drum",
+      "ratio": "16:9",
+      "width": 2048,
+      "widths": [
+        640,
+        1000,
+        1440,
+        2048
+      ],
+      "avif": true,
+      "position": "centre",
+      "alt": "Jerk chicken and pork smoking on a grill made from an oil drum, embers glowing underneath"
+    },
+    {
+      "name": "house",
+      "master": "generated/house",
+      "ratio": "3:2",
+      "width": 2000,
+      "widths": [
+        640,
+        1000,
+        1440,
+        2000
+      ],
+      "avif": true,
+      "position": "centre",
+      "alt": "A white block wall with a hatch open onto the kitchen, blank printed posters pasted beside it and a drum grill smoking on the pavement"
+    },
+    {
+      "name": "share",
+      "master": "generated/share",
+      "ratio": "40:21",
+      "width": 1200,
+      "position": "centre",
+      "widths": [],
+      "alt": "The first poster: Sunday Riddim and Jerk chicken in black on a yellow, pink and blue blend, the chicken standing in front"
+    }
+  ]
+}
