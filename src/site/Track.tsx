@@ -6,7 +6,7 @@ import { useReadable, useTracking } from '@profitstudio/restaurant-engine/react'
 import { client, demo, isSimulated } from '../lib/engine';
 import { money, phone, timeIn } from '../lib/format';
 import { findItem, sameName, type Ink } from '../lib/posters';
-import { Link } from '../lib/router';
+import { Link, onNavigate } from '../lib/router';
 import { menu, myOrders } from '../lib/store';
 import { Sheet } from './Print';
 import { Record } from './Record';
@@ -29,7 +29,9 @@ const STEPS: { [M in 'pickup' | 'delivery']: OrderStatus[] } = {
   pickup: ['received', 'accepted', 'preparing', 'ready', 'completed'],
   delivery: ['received', 'accepted', 'preparing', 'out_for_delivery', 'completed'],
 };
-const stepOf = (o: TrackedOrder) => (BAD.includes(o.status) ? -1 : STEPS[o.method].indexOf(o.status));
+/** The step the drawing shows. A delivery has no 'ready' step of its own: until it leaves, the drawing stays where 'preparing' brought it. */
+const drawn = (o: TrackedOrder): OrderStatus => (o.method === 'delivery' && o.status === 'ready' ? 'preparing' : o.status);
+const stepOf = (o: TrackedOrder) => (BAD.includes(o.status) ? -1 : STEPS[o.method].indexOf(drawn(o)));
 /** Someone is working on it: the record turns. */
 const WORKING: OrderStatus[] = ['accepted', 'preparing', 'out_for_delivery'];
 
@@ -38,7 +40,8 @@ const deviceTz = Intl.DateTimeFormat().resolvedOptions().timeZone;
 function useTz() { const { ordering, menu: m } = useReadable(menu); return ordering?.timeZone ?? m?.timeZone ?? deviceTz; }
 function useToken() {
   const [token, set] = useState(() => readTrackingToken(location.hash));
-  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); window.addEventListener('hashchange', on); return () => window.removeEventListener('hashchange', on); }, []);
+  // The website's own links change the address without a hashchange: listen to both.
+  useEffect(() => { const on = () => set(readTrackingToken(location.hash)); const off = onNavigate(on); window.addEventListener('hashchange', on); return () => { off(); window.removeEventListener('hashchange', on); }; }, []);
   return token;
 }
 /** Follows the order; in a demo, refreshes as soon as the dashboard (this tab or another) changes it. */

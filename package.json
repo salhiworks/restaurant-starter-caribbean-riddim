@@ -23,7 +23,7 @@
   "dependencies": {
     "@fontsource/barlow-semi-condensed": "5.3.1",
     "@fontsource/gasoek-one": "5.3.1",
-    "@profitstudio/restaurant-engine": "1.0.0-beta.1",
+    "@profitstudio/restaurant-engine": "1.0.0-beta.2",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
